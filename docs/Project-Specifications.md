@@ -5,7 +5,8 @@ Test-driven development (TDD) has been implemented in software engineering with 
 
 One proposed solution is the [Model-Conductor-Hardware (MCH) architecture](https://atomicobject.com/uploadedImages/archive/files/ESC-413Paper_KarleskyWilliams.pdf). By adapting the common Model-View-Presenter architecture for user-interface design into the embedded space, the MCH architecture hopes to enable test-driven development and continuous integration even with low-level software design.
 
-In this project, we have two objectives:
+## Objectives
+In this project, we have two primary objectives:
   1. Test the MCH Architecture by following TDD principles while implementing an embedded C game.
   2. Create a well-tested, extendable reflex game that can be utilized by schools as an interactive STEM display.
 
