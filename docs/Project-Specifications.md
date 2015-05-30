@@ -13,7 +13,7 @@ In this project, we have two objectives:
 ### Hardware Platform
 The Embedded Reflex Test has been designed for the [Digilent ZYBO Board](https://www.digilentinc.com/Products/Detail.cfm?Prod=ZYBO). We've implemented an MicroBlaze softprocessor, AXI Interval Timers, and various GPIO options as our hardware platform. The bitfile used is included in the repository. The FPGA platform was chosen because of the familiarity students at our university have with it.
 
-### SOftware Behavior
+### Software Behavior
 The reflex test provided in this repository will only interface with 4 LEDs and 4 buttons. However, the software architecture is set up so that extending the game to many LEDs and buttons would not be difficult.
 
 The gameplay will follows this format:

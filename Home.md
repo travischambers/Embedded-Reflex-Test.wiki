@@ -1,6 +1,6 @@
 ## [[/img/help.png]] About Reflex Test
 Quick Links:  
-  * TODO
+  * [[Project Specifications]]
 
 ## [[/img/users.png]] Project and Community
 Quick Links:
