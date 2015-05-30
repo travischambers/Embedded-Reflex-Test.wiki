@@ -25,7 +25,9 @@ The gameplay will follows this format:
   5. Steps 2-4 will be repeated for a total sequence of 10 LEDs, with 1 second between flashes.
   6. At the completion of the full sequence, the maximum, minimum, and average response times will be displayed to the user, and the average score will be saved.
   7. The game will maintain a list of the top 10 high scores (sorted by fastest response time).
+  8. The game will then reset and update the high scores if necessary.
 
 ### Additional Requirements
   * The response times must have millisecond accuracy.
   * If a user quits the game in the middle (and thus never pushes a button), the game will reset to it's start state after 5 seconds.
+  * The game must be able to run indefinitely.
