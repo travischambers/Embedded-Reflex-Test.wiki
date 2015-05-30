@@ -22,9 +22,10 @@ The gameplay will follows this format:
     * This inscruction will be displayed to the user.
   2. The reflex test will then randomly iluminate an LED, and start a timer.
   3. Time will run until the user pushes the button that corresponds with the illuminated LED.
+    * Incorrect button pushes are recorded, as will disqualify the score from being saved to the high score list.
   4. Once the user pushes the corresponding button, the timer is stopped and the value is saved.
   5. Steps 2-4 will be repeated for a total sequence of 10 LEDs, with 1 second between flashes.
-  6. At the completion of the full sequence, the maximum, minimum, and average response times will be displayed to the user, and the average score will be saved.
+  6. At the completion of the full sequence, the maximum, minimum, and average response times will be displayed to the user, along with the # of misses, and the average score will be saved.
   7. The game will maintain a list of the top 10 high scores (sorted by fastest response time).
   8. The game will then reset and update the high scores if necessary.
 
