@@ -15,7 +15,8 @@ Quick Links:
 
 ## [[/img/database.png]] Technical Documentation
 Quick Links:  
-  * TODO
+  * [UML Diagram of Reflex Test](/img/docs/uml.png)
+  * [State Machine Diagram of Reflex Test](/img/docs/state-machine.png)
 
 # Questions or need help?
 Check out our [[Talk to Us]] page for different ways of getting in touch.
