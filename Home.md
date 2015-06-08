@@ -1,6 +1,7 @@
 ## [[/img/help.png]] About Reflex Test
 Quick Links:  
   * [[Project Specifications]]
+  * [Video Demonstration](http://youtu.be/VHYy5v7rVgc)
 
 ## [[/img/users.png]] Project and Community
 Quick Links:
